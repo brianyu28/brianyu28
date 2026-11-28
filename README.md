@@ -5,7 +5,7 @@ I'm Brian, an educator and software developer.
 ## Software
 
 * [Presenter.js](https://github.com/brianyu28/presenter), a presentation tool for programmatically building animated visual slides
-* [Ostracon](https://github.com/brianyu28/ostracon), a personal database app for record-keeping
+* [Ostraca](https://github.com/brianyu28/ostraca), a personal database app for record-keeping
 * [Transact](https://github.com/brianyu28/transact), a personal finance and budgeting app
 * [Little Useful](https://github.com/brianyu28/little-useful), a collection of little, useful tools
 * [Jeopardy Player](https://github.com/brianyu28/jeopardy/), an online interface for building custom trivia games

@@ -9,9 +9,8 @@ I'm Brian, an educator and software developer.
 * [Transact](https://github.com/brianyu28/transact), a personal finance and budgeting app
 * [Little Useful](https://github.com/brianyu28/little-useful), a collection of little, useful tools
 * [Jeopardy Player](https://github.com/brianyu28/jeopardy/), an online interface for building custom trivia games
-* [Magnolia](https://github.com/brianyu28/magnolia), a Python library for developing 2D and 3D animated videos with Blender
-* [Streamline](https://github.com/brianyu28/streamline), a text-expanding automation app for macOS
-* [Classroometrics](https://github.com/brianyu28/classroometrics), a live feedback tool for students and teachers
+* [Holyoke](https://github.com/brianyu28/holyoke), a chess PGN editor for web and desktop
+* [Classroometrics](https://github.com/brianyu28/classroometrics), a live classroom feedback tool for teachers and students
 * [Tenacity](https://github.com/brianyu28/tenacity), a game focused on principles of computer science
 
 ## Teaching
